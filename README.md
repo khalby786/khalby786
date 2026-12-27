@@ -19,11 +19,11 @@
 #### Read the latest posts from my [blog](https://blog.khaleelgibran.com)
 
 <!--START_SECTION:feed-->
-* [Who runs the Arch Linux mirror in the UAE?](https:&#x2F;&#x2F;blog.khaleelgibran.com&#x2F;posts&#x2F;arch-mirror-uae&#x2F;)
+* [Food with no spices](https:&#x2F;&#x2F;blog.khaleelgibran.com&#x2F;posts&#x2F;no-taste&#x2F;)
+* [Cabs during the ADNOC Marathon, December 12](https:&#x2F;&#x2F;cabs.khaleelgibran.com&#x2F;posts&#x2F;adnoc-2026)
+* [Cabs during F1, December 3 to December 6](https:&#x2F;&#x2F;cabs.khaleelgibran.com&#x2F;posts&#x2F;f1-2026)
+* [Cabs on National Day, December 2](https:&#x2F;&#x2F;cabs.khaleelgibran.com&#x2F;posts&#x2F;national-day-2026&#x2F;)
 * [Challenge #2: Unique ID Generation](https:&#x2F;&#x2F;blog.khaleelgibran.com&#x2F;posts&#x2F;gossip-glomers-unique-ids&#x2F;)
-* [I made a Figma plugin and it was harder than I expected](https:&#x2F;&#x2F;blog.khaleelgibran.com&#x2F;posts&#x2F;chromakey&#x2F;)
-* [My greatest contribution to open-source, yet.](https:&#x2F;&#x2F;blog.khaleelgibran.com&#x2F;posts&#x2F;greatest-oss-contribution&#x2F;)
-* [你好, my LED strip is sending data to China](https:&#x2F;&#x2F;blog.khaleelgibran.com&#x2F;posts&#x2F;led-light-to-china&#x2F;)
 <!--END_SECTION:feed-->
 
 <br />
